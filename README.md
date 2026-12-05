@@ -44,5 +44,5 @@ When I'm not busy engineering autonomous robots or refining detection algorithms
 ## 📬 Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-MiraeNK-181717?style=flat-square&logo=github)](https://github.com/MiraeNK)
-[![Email](https://img.shields.io/badge/Email-miraenk7@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:miraenk7@gmail.com)
+[![Email](https://img.shields.io/badge/Email-miraenk7@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mirae@miraedev.my.id)
 
