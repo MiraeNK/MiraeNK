@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/churchill.gif" width="320" alt="Darjeeling riding a Churchill" />
+<img src="./assets/churchill.gif" width="260" alt="Darjeeling riding a Churchill" />
 
 ### Mirae
 
@@ -11,14 +11,14 @@ I write code for robots, PLCs, and the occasional app.
 
 <br />
 
-<img align="right" width="300" src="https://github.com/user-attachments/assets/ff7a9205-7f37-4b10-8df8-07f95233914d" alt="Darjeeling sipping tea" />
+<img align="right" width="275" src="https://github.com/user-attachments/assets/ff7a9205-7f37-4b10-8df8-07f95233914d" alt="Darjeeling sipping tea" />
 
 **What I work on**
 
-- **Robotics:** ROS 2 (Foxy, Jazzy), SLAM, Nav2, AMR/AGV fleet management with VDA 5050 and MQTT
-- **Automation & embedded:** Mitsubishi PLC, Modbus TCP, CANopen, ESP32, some RF and radar experiments
+- **Robotics:** ROS 2 (Foxy, Jazzy), SLAM, Nav2, AMR/AGV fleet control (VDA 5050, MQTT)
+- **Automation & embedded:** Mitsubishi PLC, Modbus TCP, CANopen, ESP32, RF/radar experiments
 - **Computer vision:** YOLO and OpenCV for detection on production lines
-- **Software:** C# WPF dashboards, Python and C++ tools, ERP, web and mobile apps
+- **Software:** C# WPF dashboards, Python/C++ tools, ERP, web & mobile apps
 
 **Outside of that:** sketching, Napoleonic and Imperial military history, tea, and *Girls und Panzer*.
 
