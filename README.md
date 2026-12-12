@@ -12,9 +12,9 @@ Industrial Informatics student at Polman Bandung · Bandung, ID
 
 <img align="right" width="370" src="./assets/darjeeling-tea.gif" alt="Darjeeling sipping tea" />
 
-I focus on **Smart Factory Automation** from shopfloor to enterprise: mixed **AGV/AMR fleets** (ROS 2, Nav2, VDA 5050), **TensorFlow/CNN production QC** vision, **NACHI & DOBOT** robotic arms, multi-vendor **PLCs** (Mitsubishi FX, Keyence, OMRON CP1E), and **ISA-95** integration across SCADA, MES, ERP, WMS, and SCM.
+I focus on **Smart Factory Automation**: mixed **AGV/AMR fleets** (ROS 2, Nav2, VDA 5050), **TensorFlow/CNN QC vision**, **NACHI & DOBOT** arms, multi-vendor **PLCs** (Mitsubishi FX, Keyence, OMRON CP1E), and **ISA-95** (SCADA, MES, ERP, WMS, SCM).
 
-Previously a Robotics & Automation intern at **PT Aisin Indonesia**, co-engineer at **POLBOTICS**, and founder of **Eventide Development Group**. Outside of work: sketching, Napoleonic & Imperial military history, tea, and *Girls und Panzer*.
+Ex-intern at **PT Aisin Indonesia**, co-engineer at **POLBOTICS**, and founder of **Eventide Development Group**. Off the clock: sketching, Napoleonic & Imperial military history, tea, and *Girls und Panzer*.
 
 <br clear="right" />
 
