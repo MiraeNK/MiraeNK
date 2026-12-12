@@ -375,78 +375,6 @@ def render_habits(m: dict) -> str:
 """
 
 
-def render_achievements(m: dict) -> str:
-    cards = [
-        {
-            "rank": "S",
-            "color": "#d4af37",
-            "bg": "#2b2410",
-            "title": "Fleet Commander (Panzer Vor!)",
-            "desc": f"ROS 2 · VDA 5050 · PLC · {m['total_repos']} repos shipped",
-            "pct": min(100, max(55, m["total_repos"] * 3)),
-        },
-        {
-            "rank": "A",
-            "color": "#c83e4d",
-            "bg": "#2b1217",
-            "title": "Proverb Collector",
-            "desc": f"{m['total_contribs']} contributions this year (still sipping tea)",
-            "pct": min(100, max(35, int(m["total_contribs"] / 3))),
-        },
-        {
-            "rank": "A",
-            "color": "#6b9955",
-            "bg": "#182414",
-            "title": "Polyglot Tank Crew",
-            "desc": f"{m['lang_count']} languages deployed across robots, ERP & RF",
-            "pct": min(100, max(45, m["lang_count"] * 7)),
-        },
-        {
-            "rank": "B",
-            "color": "#58a6ff",
-            "bg": "#111e2e",
-            "title": "Nocturnal Mechanic",
-            "desc": f"Peak commit hour {m['peak_hour']:02d}:00 WIB · sanity held by sketching",
-            "pct": min(100, max(40, 50 + m["longest_streak"] * 3)),
-        },
-    ]
-
-    tiles = []
-    for idx, c in enumerate(cards):
-        col = idx % 2
-        row = idx // 2
-        tx = 20 + col * 438
-        ty = 46 + row * 70
-        bar_w = int(328 * (c["pct"] / 100.0))
-        tiles.append(
-            f'<g>'
-            f'<rect x="{tx}" y="{ty}" width="418" height="60" rx="8" fill="#131820" stroke="#262c36" stroke-width="1"/>'
-            f'<polygon points="{tx+32},{ty+12} {tx+49},{ty+21} {tx+49},{ty+39} {tx+32},{ty+48} {tx+15},{ty+39} {tx+15},{ty+21}" '
-            f'fill="{c["bg"]}" stroke="{c["color"]}" stroke-width="1.5"/>'
-            f'<text x="{tx+32}" y="{ty+35}" text-anchor="middle" class="rank" fill="{c["color"]}">{c["rank"]}</text>'
-            f'<text x="{tx+64}" y="{ty+24}" class="ach-title">{html.escape(c["title"])}</text>'
-            f'<text x="{tx+64}" y="{ty+40}" class="ach-desc">{html.escape(c["desc"])}</text>'
-            f'<rect x="{tx+64}" y="{ty+48}" width="328" height="4" rx="2" fill="#21262d"/>'
-            f'<rect x="{tx+64}" y="{ty+48}" width="{bar_w}" height="4" rx="2" fill="{c["color"]}"/>'
-            f'</g>'
-        )
-
-    return f"""<svg viewBox="0 0 896 196" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sensha-do Engineer Achievements">
-  <style>
-    .hdr {{ font-family: Consolas, 'Courier New', monospace; font-size: 11px; font-weight: 700; letter-spacing: 1.5px; fill: #d4af37; }}
-    .tag {{ font-family: Consolas, 'Courier New', monospace; font-size: 10px; letter-spacing: 1px; fill: #8b949e; }}
-    .rank {{ font-family: Georgia, 'Times New Roman', serif; font-size: 15px; font-weight: 700; }}
-    .ach-title {{ font-family: 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #f2e9dc; }}
-    .ach-desc {{ font-family: 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 11px; fill: #9aa5b5; }}
-  </style>
-  <rect x="0.5" y="0.5" width="895" height="195" rx="10" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
-  <text x="20" y="28" class="hdr">SENSHA-D&#332; // ENGINEER ACHIEVEMENTS</text>
-  <text x="876" y="28" text-anchor="end" class="tag">ST. GLORIANA DIVISION</text>
-  {"".join(tiles)}
-</svg>
-"""
-
-
 def main() -> None:
     token = os.environ.get("GITHUB_TOKEN", "").strip()
     if not token:
@@ -458,7 +386,6 @@ def main() -> None:
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     (ASSETS_DIR / "metrics-isocalendar.svg").write_text(render_isocalendar(metrics), encoding="utf-8")
     (ASSETS_DIR / "metrics-habits.svg").write_text(render_habits(metrics), encoding="utf-8")
-    (ASSETS_DIR / "metrics-achievements.svg").write_text(render_achievements(metrics), encoding="utf-8")
     print(
         f"Generated metrics SVGs for {USERNAME}: "
         f"contribs={metrics['total_contribs']}, repos={metrics['total_repos']}, "
